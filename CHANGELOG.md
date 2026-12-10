@@ -1,5 +1,15 @@
 # Change Log
 
+## [2.0.9](https://github.com/heroku/heroku-cli-plugin-applink/compare/plugin-applink-v2.0.8...plugin-applink-v2.0.9) (2026-12-10)
+
+
+### Dependencies
+
+* bump cross-spawn from 7.0.6 to 7.1.2 ([#343](https://github.com/heroku/heroku-cli-plugin-applink/issues/343)) ([5662bdb](https://github.com/heroku/heroku-cli-plugin-applink/commit/5662bdbf101bdbefc52c2a668df76d56ff939231))
+* bump fast-xml-parser from 5.12.0 to 5.12.1 ([#342](https://github.com/heroku/heroku-cli-plugin-applink/issues/342)) ([274f3f4](https://github.com/heroku/heroku-cli-plugin-applink/commit/274f3f4547e9456e133fcf8b5abf6913ae0de50c))
+* bump ws from 8.21.1 to 8.23.1 ([#344](https://github.com/heroku/heroku-cli-plugin-applink/issues/344)) ([5ea9a90](https://github.com/heroku/heroku-cli-plugin-applink/commit/5ea9a90c7c25ddfe226d96a11bc5d2ad2775c21d))
+* override minimatch and glob to patched majors (security) ([#346](https://github.com/heroku/heroku-cli-plugin-applink/issues/346)) ([1b965fa](https://github.com/heroku/heroku-cli-plugin-applink/commit/1b965fa5e7d2a6aec87b8a880baff85daf4aa2c0))
+
 ## [2.0.8](https://github.com/heroku/heroku-cli-plugin-applink/compare/plugin-applink-v2.0.7...plugin-applink-v2.0.8) (2026-11-20)
 
 
