@@ -12,7 +12,7 @@
     "@oclif/core": "^4.14.0",
     "@oclif/plugin-help": "^6.3.0",
     "adm-zip": "^0.6.0",
-    "axios": "1.20.0",
+    "axios": "1.22.0",
     "open": "^8.4.2",
     "tsheredoc": "^1"
   },
